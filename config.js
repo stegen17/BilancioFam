@@ -17,7 +17,7 @@
    };
    ============================================================ */
 
-// window.BUDGET_CLOUD = {
-//   url:  "https://IL-TUO-PROGETTO.europe-west1.firebasedatabase.app",
-//   room: "casa-CODICE-SEGRETO"
-// };
+window.BUDGET_CLOUD = {
+  url: "https://bilanciofam-db-default-rtdb.europe-west1.firebasedatabase.app",
+  room: "bilancio-steina"
+};
